@@ -1,0 +1,12 @@
+{
+  "name": "flaris-ui-monorepo",
+  "private": true,
+  "packageManager": "pnpm@11.5.0",
+  "scripts": {
+    "dev": "pnpm --filter @flaris-ui/showcase dev",
+    "build": "pnpm --filter flaris-ui build && pnpm --filter @flaris-ui/showcase build",
+    "build:lib": "pnpm --filter flaris-ui build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter flaris-ui test"
+  }
+}
